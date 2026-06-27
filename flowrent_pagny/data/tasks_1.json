@@ -1,0 +1,29 @@
+[
+  {
+    "id": 0,
+    "task_type": "primitive"
+  },
+  {
+    "id": 1,
+    "task_type": "primitive"
+  },
+  {
+    "id": 2,
+    "task_type": "workflow",
+    "tasks": [0, 1]
+  },
+  {
+    "id": 3,
+    "task_type": "primitive"
+  },
+  {
+    "id": 4,
+    "task_type": "workflow",
+    "tasks": [2, 3]
+  },
+  {
+    "id": 5,
+    "task_type": "workflow",
+    "tasks": [1, 3]
+  }
+]
